@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Starbucks - Coffee & More</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f6f0;
+      color: #333333;
+    }
+
+    /* Navigation */
+    .navbar {
+      background-color: #00704A;
+      padding: 15px 20px;
+      overflow: hidden;
+    }
+
+    .navbar .logo {
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+      float: left;
+    }
+
+    .navbar ul {
+      list-style: none;
+      float: right;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar ul li {
+      display: inline;
+      margin-left: 20px;
+    }
+
+    .navbar ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 15px;
+    }
+
+    .navbar ul li a:hover {
+      color: #d4a017;
+    }
+
+    /* Hero Section */
+    .hero {
+      background-color: #1e3932;
+      color: white;
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .hero a {
+      background-color: white;
+      color: #1e3932;
+      padding: 12px 30px;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 25px;
+    }
+
+    .hero a:hover {
+      background-color: #d4edda;
+    }
+
+    /* Menu Section */
+    .menu {
+      background-color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .menu h2 {
+      font-size: 28px;
+      color: #00704A;
+      margin-bottom: 30px;
+    }
+
+    .menu-item {
+      display: inline-block;
+      width: 21%;
+      background-color: #f9f6f0;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px 15px;
+      margin: 10px 1%;
+      vertical-align: top;
+      text-align: center;
+    }
+
+    .menu-item .icon {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .menu-item h3 {
+      color: #1e3932;
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .menu-item p {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .menu-item .price {
+      font-weight: bold;
+      color: #00704A;
+      font-size: 15px;
+    }
+
+    /* Rewards Section */
+    .rewards {
+      background-color: #00704A;
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .rewards h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    .rewards p {
+      font-size: 16px;
+      margin-bottom: 25px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .rewards a {
+      background-color: white;
+      color: #00704A;
+      padding: 12px 28px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 25px;
+      font-size: 15px;
+    }
+
+    .rewards a:hover {
+      background-color: #f0f0f0;
+    }
+
+    /* Rewards Steps */
+    .steps {
+      background-color: #f0f8f4;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .steps h2 {
+      font-size: 26px;
+      color: #00704A;
+      margin-bottom: 30px;
+    }
+
+    .step-box {
+      display: inline-block;
+      width: 28%;
+      padding: 20px;
+      margin: 0 1%;
+      vertical-align: top;
+    }
+
+    .step-box .step-num {
+      background-color: #00704A;
+      color: white;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      font-size: 18px;
+      font-weight: bold;
+      line-height: 40px;
+      margin: 0 auto 15px auto;
+    }
+
+    .step-box h3 {
+      color: #1e3932;
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .step-box p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* Food Section */
+    .food {
+      background-color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .food h2 {
+      font-size: 28px;
+      color: #00704A;
+      margin-bottom: 30px;
+    }
+
+    .food-item {
+      display: inline-block;
+      width: 21%;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px 15px;
+      margin: 10px 1%;
+      vertical-align: top;
+      text-align: center;
+      background-color: #fdfaf5;
+    }
+
+    .food-item .icon {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .food-item h3 {
+      font-size: 15px;
+      color: #333;
+      margin-bottom: 6px;
+    }
+
+    .food-item p {
+      font-size: 13px;
+      color: #777;
+      margin-bottom: 8px;
+    }
+
+    .food-item .price {
+      color: #00704A;
+      font-weight: bold;
+    }
+
+    /* Locations Table */
+    .locations {
+      background-color: #f9f6f0;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .locations h2 {
+      font-size: 28px;
+      color: #00704A;
+      margin-bottom: 20px;
+    }
+
+    .locations table {
+      width: 65%;
+      margin: 0 auto;
+      border-collapse: collapse;
+    }
+
+    .locations table th {
+      background-color: #1e3932;
+      color: white;
+      padding: 10px 15px;
+      text-align: left;
+    }
+
+    .locations table td {
+      padding: 10px 15px;
+      border: 1px solid #ccc;
+      text-align: left;
+      background-color: white;
+    }
+
+    .locations table tr:nth-child(even) td {
+      background-color: #f0f8f4;
+    }
+
+    /* Newsletter */
+    .newsletter {
+      background-color: #1e3932;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .newsletter h2 {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    .newsletter p {
+      margin-bottom: 20px;
+      font-size: 15px;
+    }
+
+    .newsletter input {
+      padding: 10px 15px;
+      width: 250px;
+      border: none;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .newsletter button {
+      padding: 10px 20px;
+      background-color: #00704A;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 14px;
+      cursor: pointer;
+      margin-left: 8px;
+    }
+
+    .newsletter button:hover {
+      background-color: #005a3c;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #111111;
+      color: #aaaaaa;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #d4a017;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <div class="navbar">
+    <div class="logo">&#9749; Starbucks</div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Menu</a></li>
+      <li><a href="#">Rewards</a></li>
+      <li><a href="#">Stores</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>Good Coffee, Great Moments</h1>
+    <p>Start your day with your favourite Starbucks drink. Order ahead and skip the wait.</p>
+    <a href="#">Order Now</a>
+  </div>
+
+  <!-- Menu Section -->
+  <div class="menu">
+    <h2>Our Popular Drinks</h2>
+
+    <div class="menu-item">
+      <div class="icon">&#9749;</div>
+      <h3>Caramel Macchiato</h3>
+      <p>Espresso with steamed milk and caramel drizzle</p>
+      <div class="price">PKR 580</div>
+    </div>
+
+    <div class="menu-item">
+      <div class="icon">&#129482;</div>
+      <h3>Matcha Frappuccino</h3>
+      <p>Blended matcha with milk, ice and whipped cream</p>
+      <div class="price">PKR 620</div>
+    </div>
+
+    <div class="menu-item">
+      <div class="icon">&#127826;</div>
+      <h3>Strawberry Refresher</h3>
+      <p>Sweet strawberry with real fruit pieces</p>
+      <div class="price">PKR 490</div>
+    </div>
+
+    <div class="menu-item">
+      <div class="icon">&#127831;</div>
+      <h3>Vanilla Cold Brew</h3>
+      <p>Smooth cold brew topped with vanilla cream</p>
+      <div class="price">PKR 540</div>
+    </div>
+  </div>
+
+  <!-- Rewards Section -->
+  <div class="rewards">
+    <h2>Join Starbucks Rewards</h2>
+    <p>Earn Stars with every purchase and redeem them for free drinks and food. It is free to join!</p>
+    <a href="#">Join Now - It's Free</a>
+  </div>
+
+  <!-- Rewards Steps -->
+  <div class="steps">
+    <h2>How Rewards Work</h2>
+
+    <div class="step-box">
+      <div class="step-num">1</div>
+      <h3>Create an Account</h3>
+      <p>Sign up for free on the Starbucks website or mobile app.</p>
+    </div>
+
+    <div class="step-box">
+      <div class="step-num">2</div>
+      <h3>Earn Stars</h3>
+      <p>Get 2 Stars for every PKR 100 you spend on any order.</p>
+    </div>
+
+    <div class="step-box">
+      <div class="step-num">3</div>
+      <h3>Redeem Rewards</h3>
+      <p>Use your Stars to get free drinks, food, and special offers.</p>
+    </div>
+  </div>
+
+  <!-- Food Section -->
+  <div class="food">
+    <h2>Food Menu</h2>
+
+    <div class="food-item">
+      <div class="icon">&#129360;</div>
+      <h3>Butter Croissant</h3>
+      <p>Freshly baked, flaky and golden</p>
+      <div class="price">PKR 320</div>
+    </div>
+
+    <div class="food-item">
+      <div class="icon">&#127829;</div>
+      <h3>Egg and Cheese Wrap</h3>
+      <p>Scrambled eggs with cheddar cheese</p>
+      <div class="price">PKR 480</div>
+    </div>
+
+    <div class="food-item">
+      <div class="icon">&#127856;</div>
+      <h3>Chocolate Cookie</h3>
+      <p>Warm chocolate chunk cookie</p>
+      <div class="price">PKR 280</div>
+    </div>
+
+    <div class="food-item">
+      <div class="icon">&#127822;</div>
+      <h3>Fruit and Protein Box</h3>
+      <p>Fresh seasonal fruits with almond dip</p>
+      <div class="price">PKR 550</div>
+    </div>
+  </div>
+
+  <!-- Store Locations Table -->
+  <div class="locations">
+    <h2>Our Store Locations</h2>
+    <table>
+      <tr>
+        <th>City</th>
+        <th>Location</th>
+        <th>Opening Hours</th>
+      </tr>
+      <tr>
+        <td>Karachi</td>
+        <td>Dolmen Mall, Clifton</td>
+        <td>9:00 AM - 11:00 PM</td>
+      </tr>
+      <tr>
+        <td>Karachi</td>
+        <td>Lucky One Mall, Gulshan</td>
+        <td>10:00 AM - 11:00 PM</td>
+      </tr>
+      <tr>
+        <td>Lahore</td>
+        <td>Emporium Mall</td>
+        <td>9:00 AM - 12:00 AM</td>
+      </tr>
+      <tr>
+        <td>Islamabad</td>
+        <td>Centaurus Mall</td>
+        <td>10:00 AM - 11:00 PM</td>
+      </tr>
+      <tr>
+        <td>Rawalpindi</td>
+        <td>Giga Mall</td>
+        <td>10:00 AM - 10:00 PM</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- Newsletter -->
+  <div class="newsletter">
+    <h2>Stay Updated</h2>
+    <p>Subscribe to get news about seasonal drinks and special offers.</p>
+    <input type="email" placeholder="Enter your email address">
+    <button>Subscribe</button>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>
+      <a href="#">Home</a>
+      <a href="#">Menu</a>
+      <a href="#">Rewards</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Careers</a>
+    </p>
+    <p>&copy; 2025 Starbucks Corporation. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

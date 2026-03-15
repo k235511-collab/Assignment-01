@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HBL - Habib Bank Limited</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+      color: #333333;
+    }
+
+    /* Navigation */
+    .navbar {
+      background-color: #006633;
+      padding: 15px 20px;
+      overflow: hidden;
+    }
+
+    .navbar .logo {
+      color: white;
+      font-size: 26px;
+      font-weight: bold;
+      float: left;
+    }
+
+    .navbar ul {
+      list-style: none;
+      float: right;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar ul li {
+      display: inline;
+      margin-left: 20px;
+    }
+
+    .navbar ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 15px;
+    }
+
+    .navbar ul li a:hover {
+      color: #ffcc00;
+    }
+
+    /* Hero Section */
+    .hero {
+      background-color: #004d26;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h1 {
+      font-size: 38px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    .hero a {
+      background-color: #ffcc00;
+      color: #333;
+      padding: 12px 30px;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 5px;
+    }
+
+    .hero a:hover {
+      background-color: #e6b800;
+    }
+
+    /* Services Section */
+    .services {
+      background-color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .services h2 {
+      font-size: 28px;
+      color: #006633;
+      margin-bottom: 30px;
+    }
+
+    .service-box {
+      display: inline-block;
+      width: 28%;
+      background-color: #f0f8f0;
+      border: 1px solid #ccddcc;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 10px 1%;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    .service-box h3 {
+      color: #006633;
+      font-size: 18px;
+    }
+
+    .service-box p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* Stats Section */
+    .stats {
+      background-color: #006633;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .stats h2 {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    .stat-box {
+      display: inline-block;
+      width: 20%;
+      margin: 0 2%;
+    }
+
+    .stat-box h3 {
+      font-size: 32px;
+      margin: 0;
+      color: #ffcc00;
+    }
+
+    .stat-box p {
+      font-size: 14px;
+    }
+
+    /* Rates Table */
+    .rates {
+      padding: 40px 20px;
+      background-color: #f9f9f9;
+      text-align: center;
+    }
+
+    .rates h2 {
+      font-size: 28px;
+      color: #006633;
+      margin-bottom: 20px;
+    }
+
+    .rates table {
+      width: 60%;
+      margin: 0 auto;
+      border-collapse: collapse;
+    }
+
+    .rates table th {
+      background-color: #006633;
+      color: white;
+      padding: 10px 15px;
+      text-align: left;
+    }
+
+    .rates table td {
+      padding: 10px 15px;
+      border: 1px solid #ccc;
+      text-align: left;
+      background-color: white;
+    }
+
+    .rates table tr:nth-child(even) td {
+      background-color: #f0f8f0;
+    }
+
+    /* Contact Section */
+    .contact {
+      background-color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: 28px;
+      color: #006633;
+      margin-bottom: 20px;
+    }
+
+    .contact form {
+      width: 400px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .contact form label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+
+    .contact form input,
+    .contact form textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+      font-size: 14px;
+    }
+
+    .contact form button {
+      margin-top: 15px;
+      padding: 10px 25px;
+      background-color: #006633;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    .contact form button:hover {
+      background-color: #004d26;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #222222;
+      color: #cccccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #ffcc00;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <div class="navbar">
+    <div class="logo">HBL Bank</div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Personal</a></li>
+      <li><a href="#">Business</a></li>
+      <li><a href="#">Investments</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>Pakistan's Largest Bank</h1>
+    <p>Trusted by millions since 1941. Banking made simple for everyone.</p>
+    <a href="#">Open an Account</a>
+  </div>
+
+  <!-- Services Section -->
+  <div class="services">
+    <h2>Our Services</h2>
+    <div class="service-box">
+      <h3>Savings Account</h3>
+      <p>Open a savings account and earn profit on your deposits with competitive rates.</p>
+    </div>
+    <div class="service-box">
+      <h3>Home Finance</h3>
+      <p>Make your dream home a reality with affordable home loans and flexible payments.</p>
+    </div>
+    <div class="service-box">
+      <h3>Credit Cards</h3>
+      <p>Enjoy cashback, rewards, and worldwide acceptance with HBL Visa cards.</p>
+    </div>
+    <div class="service-box">
+      <h3>HBL Mobile App</h3>
+      <p>Transfer funds, pay bills, and manage your account from your smartphone.</p>
+    </div>
+    <div class="service-box">
+      <h3>SME Loans</h3>
+      <p>Get financing solutions for your small or medium business to grow faster.</p>
+    </div>
+    <div class="service-box">
+      <h3>Remittance</h3>
+      <p>Send money abroad quickly and securely with the best exchange rates.</p>
+    </div>
+  </div>
+
+  <!-- Stats Section -->
+  <div class="stats">
+    <h2>HBL in Numbers</h2>
+    <div class="stat-box">
+      <h3>1,700+</h3>
+      <p>Branches</p>
+    </div>
+    <div class="stat-box">
+      <h3>2,000+</h3>
+      <p>ATM Locations</p>
+    </div>
+    <div class="stat-box">
+      <h3>30M+</h3>
+      <p>Customers</p>
+    </div>
+    <div class="stat-box">
+      <h3>83</h3>
+      <p>Years of Service</p>
+    </div>
+  </div>
+
+  <!-- Rates Table -->
+  <div class="rates">
+    <h2>Today's Rates</h2>
+    <table>
+      <tr>
+        <th>Account Type</th>
+        <th>Profit Rate</th>
+      </tr>
+      <tr>
+        <td>PLS Savings Account</td>
+        <td>17.50% per year</td>
+      </tr>
+      <tr>
+        <td>3 Month Term Deposit</td>
+        <td>18.00% per year</td>
+      </tr>
+      <tr>
+        <td>6 Month Term Deposit</td>
+        <td>18.75% per year</td>
+      </tr>
+      <tr>
+        <td>1 Year Term Deposit</td>
+        <td>19.25% per year</td>
+      </tr>
+      <tr>
+        <td>Home Finance Rate</td>
+        <td>22.50% per year</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- Contact Section -->
+  <div class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <label>Your Name</label>
+      <input type="text" placeholder="Enter your name">
+
+      <label>Email Address</label>
+      <input type="email" placeholder="Enter your email">
+
+      <label>Phone Number</label>
+      <input type="text" placeholder="Enter your phone number">
+
+      <label>Message</label>
+      <textarea rows="4" placeholder="Write your message here"></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>
+      <a href="#">Home</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+      <a href="#">Careers</a>
+    </p>
+    <p>&copy; 2025 HBL - Habib Bank Limited. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
